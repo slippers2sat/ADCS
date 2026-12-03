@@ -150,10 +150,6 @@ Please verify calibration values, PWM limits, and sensor axis conventions before
 
 ## License
 
-No standalone license file is currently present in this repository. Source headers indicate use of STMicroelectronics BSD-licensed components. Project license terms should be confirmed before redistribution.
+This project is open source and released under the MIT License.
 
-## Acknowledgements
-
-- Antarikchya Pratisthan Nepal
-- STMicroelectronics for STM32 HAL and CMSIS
-- Contributors to the MPU6500, LSM9DS1, LittleFS, and ADCS implementations
+See the [LICENSE](./LICENSE) file for details.
